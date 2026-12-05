@@ -1,0 +1,9 @@
+product_id,product_name,category,price
+P01,Laptop,Electronics,50000
+P02,Headphones,Electronics,2000
+P03,Shoes,Fashion,3000
+P04,Watch,Accessories,5000
+P05,Mobile,Electronics,25000
+P06,Backpack,Fashion,1500
+P07,Keyboard,Electronics,2500
+P08,Sunglasses,Accessories,1800
