@@ -16,7 +16,7 @@ df=pd.read_csv('C:\\Road_to_Rewamp\\Retail Sales Data Analyzer\\Data\\customers_
 #print(df.describe(include="all"))
 
 # Check missing values
-'''
+
 print(df.isnull().sum()) #Catch isnull() only considers NaN values not empty string or whitespaces
 
 df_check = df.copy()
@@ -25,7 +25,7 @@ df_check = df_check.replace(r'^\s*$', np.nan, regex=True)
 
 print("\nActual missing values after standardization:")
 print(df_check.isnull().sum())
-'''
+
 
 
 # Check duplicate records
@@ -76,11 +76,11 @@ duplicate_ids = df_duplicates[
 ]
 
 #print(duplicate_ids)
-'''
+
 print(
     duplicate_ids.sort_values('customer_id')
 )
-'''
+
 
 df_review = df_duplicates.copy()
 duplicate_ids = df_duplicates[
@@ -96,7 +96,7 @@ df_unique = df_duplicates[
 
 
 #REPORT
-'''
+
 print("Original records:", len(df))
 
 print("Valid records:", len(df_valid))
@@ -126,7 +126,7 @@ df_review.to_csv(
     '../review_customers.csv',
     index=False
 )
-'''
+
 
 #VISUALIZATION
 import matplotlib.pyplot as plt
@@ -150,3 +150,59 @@ plt.xticks(rotation=45)
 
 plt.tight_layout()
 plt.show()
+
+
+
+df2 = pd.read_csv("C:/Road_to_Rewamp/Retail Sales Data Analyzer/Data/products.csv")
+print(df2)
+print(df2.head())
+print(df2.info())
+print(df2.describe())
+print(df2.isnull().sum())
+print(df2.duplicated().sum())
+
+'''
+df=pd.read_csv('C:\\Road_to_Rewamp\\Retail Sales Data Analyzer\\Output\\cleaned_customers.csv')
+df3 = pd.read_csv("C:/Road_to_Rewamp/Retail Sales Data Analyzer/Data/orders.csv")
+print(df3)
+print(df3.head())
+print(df3.info())
+print(df3.describe())
+print(df3.isnull().sum())
+print(df3.duplicated().sum())
+
+invalid_orders = df3[
+    ~df3['customer_id'].isin(df['customer_id'])
+]
+
+print(invalid_orders)
+
+# Remove exact duplicate rows
+df3 = df3.drop_duplicates()
+
+# Check duplicate order IDs
+duplicate_orders = df3[
+    df3.duplicated(subset=['order_id'], keep=False)
+]
+
+# Convert order_date to datetime
+df3['order_date'] = pd.to_datetime(
+    df3['order_date'],
+    errors='coerce'
+)
+
+# Check invalid dates
+invalid_dates = df3[df3['order_date'].isna()]
+
+# Check missing values
+print(df3.isnull().sum())
+
+# Check invalid customer references
+invalid_orders = df3[
+    ~df3['customer_id'].isin(df['customer_id'])
+]
+
+print(invalid_dates)
+print(invalid_orders)
+print(df3['order_date'])
+'''

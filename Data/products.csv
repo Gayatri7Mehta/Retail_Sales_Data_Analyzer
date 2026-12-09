@@ -1,9 +1,31 @@
 product_id,product_name,category,price
-P01,Laptop,Electronics,50000
-P02,Headphones,Electronics,2000
-P03,Shoes,Fashion,3000
-P04,Watch,Accessories,5000
-P05,Mobile,Electronics,25000
-P06,Backpack,Fashion,1500
-P07,Keyboard,Electronics,2500
-P08,Sunglasses,Accessories,1800
+P001,Wireless Mouse,Electronics,799
+P002,Mechanical Keyboard,Electronics,2499
+P003,USB-C Hub,Electronics,1799
+P004,Bluetooth Speaker,Electronics,2199
+P005,Laptop Stand,Accessories,999
+P006,Notebook Set,Stationery,299
+P007,Gel Pen Pack,Stationery,149
+P008,Desk Organizer,Stationery,499
+P009,Water Bottle,Home & Kitchen,599
+P010,Coffee Mug,Home & Kitchen,349
+P011,Cotton Bedsheet,Home & Kitchen,1299
+P012,Table Lamp,Home & Kitchen,899
+P013,Running Shoes,Footwear,2999
+P014,Casual Sneakers,Footwear,2499
+P015,Sports Socks Pack,Footwear,399
+P016,Travel Backpack,Bags,1899
+P017,Laptop Backpack,Bags,2299
+P018,Wallet,Accessories,699
+P019,Sunglasses,Accessories,1199
+P020,Analog Watch,Accessories,1999
+P021,Yoga Mat,Fitness,899
+P022,Resistance Bands,Fitness,499
+P023,Skipping Rope,Fitness,299
+P024,Face Wash,Personal Care,249
+P025,Moisturizer,Personal Care,399
+P026,Shampoo,Personal Care,329
+P027,Cookware Set,Home & Kitchen,3499
+P028,Air Fryer,Home & Kitchen,5999
+P029,Smart LED Bulb,Electronics,699
+P030,Power Bank,Electronics,1499
