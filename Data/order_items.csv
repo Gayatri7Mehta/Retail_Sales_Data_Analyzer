@@ -311,3 +311,5 @@ order_item_id,order_id,product_id,quantity,unit_price
 310,O0100,P011,1,1299
 311,O0100,P001,2,799
 312,O0100,P016,1,1899
+313,O0101,P001,1,799
+314,O0101,P002,1,2499

@@ -1,0 +1,54 @@
+2026-12-14 15:54:53,436 - INFO - ETL Pipeline Started
+2026-12-14 15:54:53,451 - INFO - Extracted 51 records from cleaned_customers.csv
+2026-12-14 15:54:53,456 - INFO - Extracted 30 records from products.csv
+2026-12-14 15:54:53,460 - INFO - Extracted 100 records from orders.csv
+2026-12-14 15:54:53,462 - INFO - Extracted 312 records from order_items.csv
+2026-12-14 15:54:53,532 - INFO - 0 rejected records saved for customers
+2026-12-14 15:54:53,533 - INFO - 0 rejected records saved for products
+2026-12-14 15:54:53,535 - INFO - 0 rejected records saved for orders
+2026-12-14 15:54:53,537 - INFO - 0 rejected records saved for order_items
+2026-12-14 15:54:53,656 - INFO - Loaded 51 records into customers
+2026-12-14 15:54:53,667 - INFO - Loaded 30 records into products
+2026-12-14 15:54:53,696 - INFO - Loaded 100 records into orders
+2026-12-14 15:54:53,744 - INFO - Loaded 312 records into order_items
+2026-12-14 15:54:53,807 - INFO - Verified customers: 51 records
+2026-12-14 15:54:53,811 - INFO - Verified products: 30 records
+2026-12-14 15:54:53,817 - INFO - Verified orders: 100 records
+2026-12-14 15:54:53,821 - INFO - Verified order_items: 312 records
+2026-12-14 15:54:53,821 - INFO - ETL Pipeline Completed Successfully
+2026-12-14 16:10:38,436 - INFO - ETL Pipeline Started
+2026-12-14 16:10:38,451 - INFO - Extracted 51 records from cleaned_customers.csv
+2026-12-14 16:10:38,453 - INFO - Extracted 30 records from products.csv
+2026-12-14 16:10:38,455 - INFO - Extracted 100 records from orders.csv
+2026-12-14 16:10:38,458 - INFO - Extracted 312 records from order_items.csv
+2026-12-14 16:10:38,513 - INFO - 0 rejected records saved for customers
+2026-12-14 16:10:38,515 - INFO - 0 rejected records saved for products
+2026-12-14 16:10:38,517 - INFO - 0 rejected records saved for orders
+2026-12-14 16:10:38,518 - INFO - 0 rejected records saved for order_items
+2026-12-14 16:10:38,695 - INFO - customers: 0 inserted, 51 skipped
+2026-12-14 16:10:38,721 - INFO - products: 0 inserted, 30 skipped
+2026-12-14 16:10:38,751 - INFO - orders: 0 inserted, 100 skipped
+2026-12-14 16:10:38,803 - INFO - order_items: 0 inserted, 312 skipped
+2026-12-14 16:10:38,809 - INFO - Verified customers: 51 records
+2026-12-14 16:10:38,812 - INFO - Verified products: 30 records
+2026-12-14 16:10:38,815 - INFO - Verified orders: 100 records
+2026-12-14 16:10:38,820 - INFO - Verified order_items: 312 records
+2026-12-14 16:10:38,821 - INFO - ETL Pipeline Completed Successfully
+2026-12-14 16:16:11,846 - INFO - ETL Pipeline Started
+2026-12-14 16:16:11,851 - INFO - Extracted 52 records from cleaned_customers.csv
+2026-12-14 16:16:11,854 - INFO - Extracted 30 records from products.csv
+2026-12-14 16:16:11,855 - INFO - Extracted 101 records from orders.csv
+2026-12-14 16:16:11,859 - INFO - Extracted 314 records from order_items.csv
+2026-12-14 16:16:11,907 - INFO - 0 rejected records saved for customers
+2026-12-14 16:16:11,909 - INFO - 0 rejected records saved for products
+2026-12-14 16:16:11,911 - INFO - 0 rejected records saved for orders
+2026-12-14 16:16:11,912 - INFO - 0 rejected records saved for order_items
+2026-12-14 16:16:12,024 - INFO - customers: 1 inserted, 51 skipped
+2026-12-14 16:16:12,045 - INFO - products: 0 inserted, 30 skipped
+2026-12-14 16:16:12,082 - INFO - orders: 1 inserted, 100 skipped
+2026-12-14 16:16:12,147 - INFO - order_items: 2 inserted, 312 skipped
+2026-12-14 16:16:12,155 - INFO - Verified customers: 52 records
+2026-12-14 16:16:12,156 - INFO - Verified products: 30 records
+2026-12-14 16:16:12,157 - INFO - Verified orders: 101 records
+2026-12-14 16:16:12,159 - INFO - Verified order_items: 314 records
+2026-12-14 16:16:12,159 - INFO - ETL Pipeline Completed Successfully
